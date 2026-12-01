@@ -34,7 +34,7 @@ snakeyaml = "2.6"
 reactor = "3.7.12"
 ulidKotlin = "1.6.0"
 mockk="1.13.2"
-micronautRetry="5.2.17"
+micronautRetry="5.2.26"
 mockwebserver="4.12.0"
 kotlinxCoroutinesTest="1.11.0"
 
